@@ -1,0 +1,9 @@
+
+User-agent: *
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /storage/
+
+Allow: /
+
+Sitemap: https://ir521-03.ru/sitemap.xml
